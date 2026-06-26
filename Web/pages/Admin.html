@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Assets/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Gérant_PTA</title>
+</head>
+
+<body class="admin-body">
+
+    <button id="sidebar-toggle" class="sidebar-toggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar" id="admin-sidebar">
+            <header class="admin-sidebar-header">
+                <div class="admin-logo">Place <span>To</span> Eat</div>
+                <h1>Side_gérant</h1>
+            </header>
+
+            <nav class="admin-nav">
+                <a href="#dashboard" class="active"><i class="fas fa-chart-pie"></i> Tableau de bord</a>
+                <a href="#produits"><i class="fas fa-utensils"></i> Produits</a>
+                <a href="#reservations"><i class="fas fa-calendar-check"></i> Réservations</a>
+                <a href="../Index.html"><i class="fas fa-arrow-left"></i> Retour au site</a>
+            </nav>
+
+            <a href="log.html" class="admin-logout"><i class="fas fa-sign-out-alt"></i> Déconnexion</a>
+        </aside>
+
+        <main class="admin-main">
+
+            <div class="admin-topbar">
+                <h2>Tableau de bord</h2>
+                <div class="admin-profile">
+                    <div class="admin-avatar">A</div>
+                    <span>Admin Gérant</span>
+                </div>
+            </div>
+
+            <!-- Dashboard -->
+            <section id="dashboard" class="admin-section">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon orange"><i class="fas fa-receipt"></i></div>
+                        <div>
+                            <h3>12</h3>
+                            <p>Commandes aujourd'hui</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue"><i class="fas fa-calendar-check"></i></div>
+                        <div>
+                            <h3>5</h3>
+                            <p>Réservations en attente</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green"><i class="fas fa-utensils"></i></div>
+                        <div>
+                            <h3>24</h3>
+                            <p>Produits actifs</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon red"><i class="fas fa-coins"></i></div>
+                        <div>
+                            <h3>148 000 frs</h3>
+                            <p>Revenu du jour</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Produits -->
+            <section id="produits" class="admin-section">
+                <div class="section-header">
+                    <h2>Gestion des produits</h2>
+                    <button id="btn-open-modal" class="btn-add"><i class="fas fa-plus"></i> Ajouter un produit</button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="admin-table" id="products-table">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Nom</th>
+                                <th>Prix</th>
+                                <th>Stock</th>
+                                <th>Disponibilité</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><img src="../Assets/image/téléchargement (2).jpg" alt="Plat Poulet"
+                                        class="table-img"></td>
+                                <td>Plat Poulet</td>
+                                <td>2000 frs</td>
+                                <td>15</td>
+                                <td><span class="badge">Disponible</span></td>
+                                <td class="actions-cell">
+                                    <button class="action-btn edit"><i class="fas fa-pen"></i></button>
+                                    <button class="action-btn delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Assets/image/téléchargement (2).jpg" alt="Plat Poisson"
+                                        class="table-img"></td>
+                                <td>Plat Poisson</td>
+                                <td>2500 frs</td>
+                                <td>0</td>
+                                <td><span class="badge unavailable">Non disponible</span></td>
+                                <td class="actions-cell">
+                                    <button class="action-btn edit"><i class="fas fa-pen"></i></button>
+                                    <button class="action-btn delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Assets/image/téléchargement (2).jpg" alt="Plat Boeuf"
+                                        class="table-img"></td>
+                                <td>Plat Boeuf</td>
+                                <td>3000 frs</td>
+                                <td>8</td>
+                                <td><span class="badge">Disponible</span></td>
+                                <td class="actions-cell">
+                                    <button class="action-btn edit"><i class="fas fa-pen"></i></button>
+                                    <button class="action-btn delete"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Réservations -->
+            <section id="reservations" class="admin-section">
+                <div class="section-header">
+                    <h2>Messages de réservation</h2>
+                </div>
+
+                <div class="reservation-list">
+                    <div class="reservation-card">
+                        <div class="reservation-info">
+                            <h3>Jean Mabiala</h3>
+                            <p><i class="fas fa-users"></i> 4 personnes</p>
+                            <p><i class="fas fa-calendar"></i> 28/06/2026</p>
+                        </div>
+                        <span class="badge pending">En attente</span>
+                        <div class="reservation-actions">
+                            <button class="action-btn confirm"><i class="fas fa-check"></i></button>
+                            <button class="action-btn delete"><i class="fas fa-times"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="reservation-card">
+                        <div class="reservation-info">
+                            <h3>Sarah Loemba</h3>
+                            <p><i class="fas fa-users"></i> 2 personnes</p>
+                            <p><i class="fas fa-calendar"></i> 29/06/2026</p>
+                        </div>
+                        <span class="badge">Confirmée</span>
+                        <div class="reservation-actions">
+                            <button class="action-btn confirm"><i class="fas fa-check"></i></button>
+                            <button class="action-btn delete"><i class="fas fa-times"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="reservation-card">
+                        <div class="reservation-info">
+                            <h3>David Nkounkou</h3>
+                            <p><i class="fas fa-users"></i> 6 personnes</p>
+                            <p><i class="fas fa-calendar"></i> 30/06/2026</p>
+                        </div>
+                        <span class="badge pending">En attente</span>
+                        <div class="reservation-actions">
+                            <button class="action-btn confirm"><i class="fas fa-check"></i></button>
+                            <button class="action-btn delete"><i class="fas fa-times"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Ajout de produit -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2>Ajouter un produit</h2>
+                <button id="btn-close-modal" class="modal-close"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="add-product-form" class="modal-form">
+                <input type="text" id="new-name" placeholder="Nom du plat" required>
+                <input type="text" id="new-price" placeholder="Prix (ex: 2000 frs)" required>
+                <input type="number" id="new-stock" placeholder="Stock" required>
+                <select id="new-dispo">
+                    <option value="1">Disponible</option>
+                    <option value="0">Non disponible</option>
+                </select>
+                <button type="submit" class="btn-submit-modal">Ajouter le produit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- toast de notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="../Assets/admin.js"></script>
+</body>
+
+</html>

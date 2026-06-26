@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Assets/Style.css">
+    <title>Détails du Plat - Place To Eat</title>
+</head>
+
+<body>
+    <header class="header solid">
+        <div class="logo">
+            Place <span>To</span> Eat
+        </div>
+        <div class="nav">
+            <a href="../Index.html">home</a>
+            <a href="commande.html">Co & Res</a>
+            <a href="log.html">Connexion</a>
+        </div>
+    </header>
+
+    <main class="product-detail-main">
+        <div class="back-navigation">
+            <a href="../Index.html" class="btn-back">
+                <i class="fas fa-arrow-left"></i> Retour aux plats
+            </a>
+        </div>
+
+        <section class="product-detail-container">
+            <div class="product-image-side">
+                <img id="product-img" src="../Assets/image/téléchargement (2).jpg" alt="Plat Poulet">
+            </div>
+            <div class="product-info-side">
+                <h1 id="product-name">Plat Poulet</h1>
+                <div class="product-meta">
+                    <span id="product-badge" class="badge">Disponible</span>
+                    <span id="product-stock" class="stock-info">Stock : 15 portions</span>
+                </div>
+                <h2 id="product-price" class="product-price-val">2000 frs</h2>
+
+                <div class="product-description">
+                    <h3>Description</h3>
+                    <p id="product-desc">Très bon et épicé pour tous les amoureux du piment.</p>
+                    <p class="product-details-extra">
+                        Préparé avec soin par nos chefs, ce plat emblématique réunit des saveurs authentiques et des
+                        ingrédients frais du marché. C'est l'un de nos plats signatures, particulièrement apprécié pour
+                        ses assaisonnements équilibrés et sa cuisson parfaite.
+                    </p>
+                </div>
+
+                <!-- Product Options -->
+                <div class="product-options">
+                    <div class="option-group">
+                        <label for="side-select">Accompagnement :</label>
+                        <select id="side-select">
+                            <option value="riz">Riz parfumé</option>
+                            <option value="frites">Frites croustillantes</option>
+                            <option value="alloco">Alloco (Banane pesée)</option>
+                            <option value="puree">Purée de pommes de terre</option>
+                        </select>
+                    </div>
+                    <div class="option-group quantity-selector-group">
+                        <label>Quantité :</label>
+                        <div class="quantity-selector">
+                            <button id="qty-minus" class="qty-btn">-</button>
+                            <span id="qty-val">1</span>
+                            <button id="qty-plus" class="qty-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Button -->
+                <div class="product-action">
+                    <a id="btn-order-now" class="btn-order-large" href="commande.html">
+                        <i class="fas fa-shopping-cart"></i> Commander ce plat
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Navigation Bar for Mobile -->
+    <div class="bottom-nav">
+        <a href="../Index.html" class="bottom-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="commande.html" class="bottom-nav-item">
+            <i class="fas fa-receipt"></i>
+            <span>Co & Res</span>
+        </a>
+        <a href="log.html" class="bottom-nav-item">
+            <i class="fas fa-user"></i>
+            <span>Connexion</span>
+        </a>
+    </div>
+
+    <footer>
+        <p>Place to eat @ 2026 - 2027</p>
+    </footer>
+
+    <script src="../Assets/card.js"></script>
+    <script src="../Assets/Script.js"></script>
+</body>
+
+</html>

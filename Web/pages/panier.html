@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Assets/Style.css">
+    <title>Votre Panier - Place To Eat</title>
+</head>
+
+<body>
+    <header class="header solid">
+        <div class="logo">
+            Place <span>To</span> Eat
+        </div>
+        <div class="nav">
+            <a href="../Index.html">home</a>
+            <a href="commande.html">Co & Res</a>
+            <a href="log.html">Connexion</a>
+        </div>
+    </header>
+
+    <main class="cart-main">
+        <div class="back-navigation">
+            <a href="../Index.html" class="btn-back">
+                <i class="fas fa-arrow-left"></i> Retour au menu
+            </a>
+        </div>
+
+        <h1>Votre Panier</h1>
+
+        <div class="cart-layout">
+            <div class="cart-items-section">
+                <div id="cart-empty-message" class="welcome" style="display: none;">
+                    <p>Votre panier est actuellement vide. Rendez-vous sur la page d'accueil pour ajouter des plats !
+                    </p>
+                </div>
+                <div id="cart-items-list" class="cart-items-list">
+                </div>
+            </div>
+
+            <div id="cart-summary-section" class="cart-summary-section">
+                <div class="summary-card">
+                    <h2>Résumé de la commande</h2>
+                    <div class="summary-row">
+                        <span>Nombre d'articles :</span>
+                        <span id="summary-count">0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Sous-total :</span>
+                        <span id="summary-subtotal">0 frs</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Livraison :</span>
+                        <span class="delivery-free">Gratuite</span>
+                    </div>
+                    <hr>
+                    <div class="summary-row total-row">
+                        <span>Total :</span>
+                        <span id="summary-total">0 frs</span>
+                    </div>
+
+                    <button id="btn-checkout" class="btn-checkout">
+                        Valider la commande
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- navigation pour mobile -->
+    <div class="bottom-nav">
+        <a href="../Index.html" class="bottom-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="commande.html" class="bottom-nav-item">
+            <i class="fas fa-receipt"></i>
+            <span>Co & Res</span>
+        </a>
+        <a href="log.html" class="bottom-nav-item">
+            <i class="fas fa-user"></i>
+            <span>Connexion</span>
+        </a>
+    </div>
+
+    <footer>
+        <p>Place to eat @ 2026 - 2027</p>
+    </footer>
+
+    <script src="../Assets/Script.js"></script>
+    <script src="../Assets/panier.js"></script>
+</body>
+
+</html>
